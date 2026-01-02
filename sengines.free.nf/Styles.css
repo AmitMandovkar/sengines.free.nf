@@ -1,0 +1,121 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: url('img/1.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    text-align: center;
+}
+
+nav {
+    width: 100%;
+    background-color: rgba(26, 1, 1, 0.8); /* Semi-transparent white background */
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000; /* Black text */
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #93e690;
+}
+
+.container {
+    width: 80%;
+    max-width: 1200px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+h1 {
+    margin: 20px 0;
+    color: #fff;
+}
+
+.search-engines {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.engine {
+    background: rgba(6, 0, 45, 0.8);
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    width: 250px;
+    transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.engine::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: inherit;
+    transform: rotateX(180deg);
+    opacity: 0.5;
+    transition: transform 0.3s, opacity 0.3s;
+}
+
+.engine:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.7);
+    background-color: rgba(51, 51, 51, 0.8);
+}
+
+.engine:hover::after {
+    transform: rotateX(180deg) translateY(-50%);
+    opacity: 0.8;
+}
+
+.engine img {
+    max-width: 100px;
+}
+
+.engine h2 {
+    margin: 15px 0;
+    color: rgb(255, 255, 255); /* Semi-transparent green text */
+}
+
+.engine a {
+    text-decoration: none;
+    color: #000;
+    background-color: #8a89e9;
+    padding: 10px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.engine a:hover {
+    background-color: #105f04;
+}
+
+#about {
+    margin-top: 50px;
+}
